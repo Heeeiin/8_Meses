@@ -1,0 +1,96 @@
+/* Configurações gerais e de fundo (continua igual) */
+body {
+    background-image: url('images/background-desktop.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+@media (max-width: 768px) {
+    body {
+        background-image: url('images/background-mobile.jpg');
+    }
+}
+
+/* Container principal da página */
+.main-container {
+    width: 100%;
+    text-align: center;
+}
+
+/* Título principal */
+h1 {
+    color: #c2185b;
+    font-size: 2.5rem;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Container do Slideshow (usa Flexbox para alinhar botões e foto) */
+.slideshow-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* Espaço entre os botões e a foto */
+    margin-top: 20px;
+}
+
+/* Estilo dos botões de navegação */
+.nav-button {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%; /* Deixa o botão redondo */
+    width: 50px;
+    height: 50px;
+    font-size: 2rem;
+    color: #c2185b;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+.nav-button:hover {
+    background-color: white;
+    transform: scale(1.1); /* Aumenta um pouco o botão ao passar o mouse */
+}
+
+/* Estilo do Cartão Polaroid (reaproveitando o estilo anterior) */
+#polaroid-card {
+    background-color: white;
+    padding: 15px 15px 20px 15px; /* Base um pouco menor */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 3px;
+    max-width: 400px;
+    width: 100%;
+    transition: opacity 0.4s ease; /* EFEITO DE TRANSIÇÃO */
+}
+#polaroid-card.fade-out {
+    opacity: 0; /* Classe para o efeito de desaparecer */
+}
+#foto-aleatoria {
+    width: 100%;
+    height: auto;
+}
+
+/* Estilo do contador */
+#contador {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Sombra no texto para legibilidade */
+}
+
+/* Classe para esconder os botões de navegação */
+.nav-button.hidden {
+    visibility: hidden; /* O botão fica invisível, mas ainda ocupa espaço */
+}
